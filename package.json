@@ -1,0 +1,7 @@
+{
+  "type": "commonjs",
+  "dependencies": {
+    "@scure/btc-signer": "^2.0.1",
+    "cbor2": "^2.0.1"
+  }
+}
